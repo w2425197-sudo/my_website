@@ -1,0 +1,613 @@
+<button class="btn btn-primary">Create PHP code</button>
+                        <button class="btn btn-primary">Refresh</button>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 10px; margin: 15px 0;">
+                        <span>Show all</span>
+                        <span>Number of rows:</span>
+                        <select>
+                            <option>25</option>
+                        </select>
+                        <span>Filter rows:</span>
+                        <input type="text" placeholder="Search this table">
+                        <span>Sort by key:</span>
+                        <select>
+                            <option>None</option>
+                        </select>
+                    </div>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Edit</th>
+                                <th>#</th>
+                                <th>Copy</th>
+                                <th>Delete</th>
+                                <th>Shift</th>
+                                <th>Delete</th>
+                                <th>Delete</th>
+                                <th>Delete</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><button class="btn btn-primary">Edit</button></td>
+                                <td>1</td>
+                                <td><button class="btn btn-primary">Copy</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-warning">Shift</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                            </tr>
+                            <tr>
+                                <td><button class="btn btn-primary">Edit</button></td>
+                                <td>2</td>
+                                <td><button class="btn btn-primary">Copy</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-warning">Shift</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                            </tr>
+                            <tr>
+                                <td><button class="btn btn-primary">Edit</button></td>
+                                <td>3</td>
+                                <td><button class="btn btn-primary">Copy</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-warning">Shift</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                            </tr>
+                            <tr>
+                                <td><button class="btn btn-primary">Edit</button></td>
+                                <td>4</td>
+                                <td><button class="btn btn-primary">Copy</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                                <td><button class="btn btn-danger">Delete</button></td>
+                            </tr>
+                        </tbody>
+</table>
+                </div>
+                
+                <div class="card">
+                    <h3>3. Query results operations</h3>
+                    <div style="display: flex; gap: 10px;">
+                        <button class="btn btn-primary">Print</button>
+                        <button class="btn btn-primary">Copy to clipboard</button>
+                        <button class="btn btn-primary">Export</button>
+                        <button class="btn btn-primary">Display chart</button>
+                        <button class="btn btn-primary">Create view</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- إدارة المستخدمين -->
+        <div id="users-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">إدارة المستخدمين</h1>
+                </div>
+                
+                <div class="card">
+                    <h2>إضافة مستخدم جديد</h2>
+                    <div class="form-group">
+                        <label for="new-username">اسم المستخدم</label>
+                        <input type="text" id="new-username">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="new-password">كلمة المرور</label>
+                        <input type="password" id="new-password">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="full-name">الاسم الكامل</label>
+                        <input type="text" id="full-name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email">
+                    </div>
+                    
+                    <button class="btn btn-success">إضافة مستخدم</button>
+                </div>
+                
+                <div class="card">
+                    <h2>قائمة المستخدمين</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>اسم المستخدم</th>
+                                <th>الاسم الكامل</th>
+                                <th>البريد الإلكتروني</th>
+                                <th>الدور</th>
+                                <th>تاريخ الإنشاء</th>
+                                <th>الإجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>student1</td>
+                                <td>محمد عبدالله</td>
+                                <td>student1@university.edu</td>
+                                <td>Student</td>
+                                <td>2025-11-28</td>
+                                <td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>teacher1</td>
+                                <td>د. أحمد المحمد</td>
+                                <td>teacher1@university.edu</td>
+                                <td>Teacher</td>
+                                <td>2025-11-28</td>
+                                <td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>admin</td>
+                                <td>مدير النظام</td>
+                                <td>admin@university.edu</td>
+                                <td>Admin</td>
+                                <td>2025-11-28</td>
+<td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- إدارة المواد الدراسية -->
+        <div id="courses-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">إدارة المواد الدراسية</h1>
+                </div>
+                
+                <div class="card">
+                    <h2>إضافة مادة جديدة</h2>
+                    <div class="form-group">
+                        <label for="course-code">رمز المادة</label>
+                        <input type="text" id="course-code">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="course-name">اسم المادة</label>
+                        <input type="text" id="course-name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="course-teacher">المعلم</label>
+                        <select id="course-teacher">
+                            <option>اختر المعلم</option>
+                            <option>د. أحمد الحميد</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="course-hours">عدد الساعات</label>
+                        <input type="number" id="course-hours" min="1" max="5">
+                    </div>
+                    
+                    <button class="btn btn-success">إضافة مادة</button>
+                </div>
+                
+                <div class="card">
+                    <h2>قائمة المواد الدراسية</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>الإجراءات</th>
+                                <th>الساعات</th>
+                                <th>المعلم</th>
+                                <th>اسم المادة</th>
+                                <th>رمز المادة</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                                <td>5</td>
+                                <td>د. أحمد الحميد</td>
+                                <td>الكيمياء العامة</td>
+                                <td>CHEM101</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                                <td>4</td>
+                                <td>د. أحمد الحميد</td>
+                                <td>الفيزياء العامة</td>
+                                <td>PHYS101</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                                <td>3</td>
+                                <td>د. أحمد الحميد</td>
+                                <td>اللغة الإنجليزية</td>
+                                <td>ENG101</td>
+                            </tr>
+                            <tr>
+                                <td>
+<button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                                <td>2</td>
+                                <td>د. أحمد الحميد</td>
+                                <td>الرياضيات المتقدمة</td>
+                                <td>MATH201</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <button class="btn btn-primary">تعديل</button>
+                                    <button class="btn btn-danger">حذف</button>
+                                </td>
+                                <td>1</td>
+                                <td>د. أحمد الحميد</td>
+                                <td>مقدمة في البرمجة</td>
+                                <td>CS101</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- لوحة المعلم -->
+        <div id="teacher-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">طالب - قائمة الطلاب في موادك</h1>
+                </div>
+                
+                <div class="card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>الإجراءات</th>
+                                <th>رمز المادة</th>
+                                <th>المادة</th>
+                                <th>البريد الإلكتروني</th>
+                                <th>اسم الطالب</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><button class="btn btn-primary">إدارة الدرجات</button></td>
+                                <td>CS101</td>
+                                <td>مقدمة في البرمجة</td>
+                                <td>student1@university.edu</td>
+                                <td>محمد عبدالله</td>
+                            </tr>
+                            <tr>
+                                <td><button class="btn btn-primary">إدارة الدرجات</button></td>
+                                <td>MATH201</td>
+                                <td>الرياضيات المتقدمة</td>
+                                <td>student1@university.edu</td>
+                                <td>محمد عبدالله</td>
+                            </tr>
+                            <tr>
+                                <td><button class="btn btn-primary">إدارة الدرجات</button></td>
+                                <td>ENG101</td>
+                                <td>اللغة الإنجليزية</td>
+                                <td>student1@university.edu</td>
+                                <td>محمد عبدالله</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="card">
+                    <h2>إضافة درجة جديدة</h2>
+                    <div class="form-group">
+                        <label for="grade-name">اسم التقييم</label>
+                        <input type="text" id="grade-name" placeholder="مثال: الاختبار النصفي">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="grade-max">الدرجة الكاملة</label>
+                        <input type="number" id="grade-max">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="grade-type">نوع التقييم</label>
+                        <select id="grade-type">
+                            <option>اختبار</option>
+                            <option>واجب</option>
+                            <option>مشروع</option>
+                            <option>مشاركة</option>
+                        </select>
+                    </div>
+<button class="btn btn-success">إضافة درجة</button>
+                </div>
+                
+                <div class="card">
+                    <h2>جدول الدرجات</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>التاريخ</th>
+                                <th>النوع</th>
+                                <th>النسبة</th>
+                                <th>الدرجة</th>
+                                <th>التقييم</th>
+                                <th>المادة</th>
+                                <th>الطالب</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>اختبار</td>
+                                <td>95.0%</td>
+                                <td>40.00 / 38.00</td>
+                                <td>الاختبار النصفي</td>
+                                <td>MATH201</td>
+                                <td>محمد عبدالله - الرياضيات المتقدمة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>واجب</td>
+                                <td>83.3%</td>
+                                <td>30.00 / 25.00</td>
+                                <td>الواجب العملي</td>
+                                <td>MATH201</td>
+                                <td>محمد عبدالله - الرياضيات المتقدمة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>اختبار</td>
+                                <td>84.0%</td>
+                                <td>50.00 / 42.00</td>
+                                <td>اختبار القراءة</td>
+                                <td>ENG101</td>
+                                <td>محمد عبدالله - اللغة الإنجليزية</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>اختبار</td>
+                                <td>90.0%</td>
+                                <td>50.00 / 45.00</td>
+                                <td>الاختبار النصفي الأول</td>
+                                <td>CS101</td>
+                                <td>محمد عبدالله - مقدمة في البرمجة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>واجب</td>
+                                <td>90.0%</td>
+                                <td>20.00 / 18.00</td>
+                                <td>الواجب الأول</td>
+                                <td>CS101</td>
+                                <td>محمد عبدالله - مقدمة في البرمجة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>مشروع</td>
+                                <td>85.0%</td>
+                                <td>100.00 / 85.00</td>
+                                <td>المشروع النهائي</td>
+                                <td>CS101</td>
+                                <td>محمد عبدالله - مقدمة في البرمجة</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- لوحة الطالب -->
+        <div id="student-page" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">درجاتي</h1>
+                </div>
+                
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-value">85.3%</div>
+                        <div class="stat-title">المعدل الحالي</div>
+                    </div>
+                    <div class="stat-card">
+<div class="stat-value">87.9%</div>
+                        <div class="stat-title">المعدل العام</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">6</div>
+                        <div class="stat-title">إجمالي التقييمات</div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h2>سجل الدرجات</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>التاريخ</th>
+                                <th>النسبة</th>
+                                <th>الدرجة</th>
+                                <th>التقييم</th>
+                                <th>المادة</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>83.3%</td>
+                                <td>30.00 / 25.00</td>
+                                <td>الواجب العملي</td>
+                                <td>MATH201 - الرياضيات المتقدمة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>90.0%</td>
+                                <td>20.00 / 18.00</td>
+                                <td>الواجب الأول</td>
+                                <td>CS101 - مقدمة في البرمجة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>95.0%</td>
+                                <td>40.00 / 38.00</td>
+                                <td>الاختبار النصفي</td>
+                                <td>MATH201 - الرياضيات المتقدمة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>84.0%</td>
+                                <td>50.00 / 42.00</td>
+                                <td>اختبار القراءة</td>
+                                <td>ENG101 - اللغة الإنجليزية</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>90.0%</td>
+                                <td>50.00 / 45.00</td>
+                                <td>الاختبار النصفي الأول</td>
+                                <td>CS101 - مقدمة في البرمجة</td>
+                            </tr>
+                            <tr>
+                                <td>2025-11-28</td>
+                                <td>85.0%</td>
+                                <td>100.00 / 85.00</td>
+                                <td>المشروع النهائي</td>
+                                <td>CS101 - مقدمة في البرمجة</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // التحكم في التنقل بين الصفحات
+        document.addEventListener('DOMContentLoaded', function() {
+            // عناصر الصفحات
+            const loginPage = document.getElementById('login-page');
+            const dashboard = document.getElementById('dashboard');
+            const pages = document.querySelectorAll('.page');
+            
+            // زر تسجيل الدخول
+            document.getElementById('login-btn').addEventListener('click', function() {
+                const username = document.getElementById('username').value;
+                const password = document.getElementById('password').value;
+                
+                if (username && password) {
+                    // إخفاء صفحة تسجيل الدخول وإظهار لوحة التحكم
+                    loginPage.classList.remove('active');
+                    dashboard.classList.add('active');
+                    
+                    // إظهار صفحة الطالب كصفحة افتراضية
+showPage('student');
+                } else {
+                    alert('يرجى إدخال اسم المستخدم وكلمة المرور');
+                }
+            });
+            
+            // زر تسجيل الخروج
+            document.getElementById('logout-btn').addEventListener('click', function() {
+                // إخفاء لوحة التحكم وإظهار صفحة تسجيل الدخول
+                dashboard.classList.remove('active');
+                loginPage.classList.add('active');
+                
+                // إعادة تعيين حقول تسجيل الدخول
+                document.getElementById('username').value = '';
+                document.getElementById('password').value = '';
+            });
+            
+            // التنقل بين الصفحات
+            document.querySelectorAll('.navbar-nav a[data-page]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const pageName = this.getAttribute('data-page');
+                    showPage(pageName);
+                });
+            });
+            
+            // وظيفة إظهار الصفحة المحددة
+            function showPage(pageName) {
+                // إخفاء جميع الصفحات
+                pages.forEach(page => {
+                    if (page.id !== 'login-page') {
+                        page.classList.remove('active');
+                    }
+                });
+                
+                // إظهار الصفحة المطلوبة
+                const targetPage = document.getElementById(`${pageName}-page`);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                }
+            }
+            
+            // إضافة مستخدم جديد
+            document.querySelector('#users-page .btn-success').addEventListener('click', function() {
+                const username = document.getElementById('new-username').value;
+                const fullName = document.getElementById('full-name').value;
+                
+                if (username && fullName) {
+                    alert(`تم إضافة المستخدم ${fullName} بنجاح`);
+                    // إعادة تعيين الحقول
+                    document.getElementById('new-username').value = '';
+                    document.getElementById('new-password').value = '';
+                    document.getElementById('full-name').value = '';
+                    document.getElementById('email').value = '';
+                } else {
+                    alert('يرجى ملء جميع الحقول المطلوبة');
+                }
+            });
+            
+            // إضافة مادة جديدة
+            document.querySelector('#courses-page .btn-success').addEventListener('click', function() {
+                const courseCode = document.getElementById('course-code').value;
+                const courseName = document.getElementById('course-name').value;
+                
+                if (courseCode && courseName) {
+                    alert(`تم إضافة المادة ${courseName} بنجاح`);
+                    // إعادة تعيين الحقول
+                    document.getElementById('course-code').value = '';
+                    document.getElementById('course-name').value = '';
+                    document.getElementById('course-hours').value = '';
+                } else {
+                    alert('يرجى ملء جميع الحقول المطلوبة');
+                }
+            });
+            
+            // إضافة درجة جديدة
+            document.querySelector('#teacher-page .btn-success').addEventListener('click', function() {
+                const gradeName = document.getElementById('grade-name').value;
+                
+                if (gradeName) {
+                    alert(`تم إضافة التقييم ${gradeName} بنجاح`);
+                    // إعادة تعيين الحقول
+                    document.getElementById('grade-name').value = '';
+                    document.getElementById('grade-max').value = '';
+                } else {
+                    alert('يرجى إدخال اسم التقييم');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
